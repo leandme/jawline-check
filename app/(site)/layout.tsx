@@ -11,6 +11,37 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <Script
+          id="ezoic-privacy"
+          strategy="beforeInteractive"
+          data-cfasync="false"
+          src="https://cmp.gatekeeperconsent.com/min.js"
+        />
+        <Script
+          id="ezoic-privacy-cmp"
+          strategy="beforeInteractive"
+          data-cfasync="false"
+          src="https://the.gatekeeperconsent.com/cmp.min.js"
+        />
+        <Script id="ezoic-init" strategy="beforeInteractive">
+          {`
+            window.ezstandalone = window.ezstandalone || {};
+            window.ezstandalone.cmd = window.ezstandalone.cmd || [];
+          `}
+        </Script>
+        <Script
+          id="ezoic-loader"
+          strategy="beforeInteractive"
+          async
+          src="//www.ezojs.com/ezoic/sa.min.js"
+        />
+        <Script
+          id="ezoic-analytics"
+          strategy="beforeInteractive"
+          src="//ezoicanalytics.com/analytics.js"
+        />
+      </head>
       <body className="bg-base-100 text-base-content">
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-6LLRSM3Y4E"
