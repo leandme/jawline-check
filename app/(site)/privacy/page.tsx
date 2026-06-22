@@ -49,6 +49,8 @@ export default function PrivacyPolicy() {
         </ul>
       </section>
 
+      <span id="ezoic-privacy-policy-embed"></span>
+
       <section className="mb-6">
         <h2 className="text-2xl font-semibold mb-4">Contact</h2>
         <p>
